@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Local scraping tooling / original mirror (not part of the published site)
+mirror.py
+site/
+
+# Local agent + workspace config
+.agents/
+.claude/
+.context/
+skills-lock.json
+.gitkeep

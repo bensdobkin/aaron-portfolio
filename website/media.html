@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16.png" />
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
+  <title>Media — Aaron Rib</title>
+  <meta name="description" content="Watch and listen: performances by flutist Aaron Rib — Debussy, Weinberg, chamber works, and more." />
+  <link rel="preload" href="fonts/EBGaramond-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/home.css" />
+  <script>
+    // Set the theme before first paint (no flash): light by default; dark only if chosen.
+    (function () {
+      try {
+        // Always light unless the visitor has explicitly chosen dark.
+        var t = localStorage.getItem("theme") === "dark" ? "dark" : "light";
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+  <script src="js/theme.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Aaron Rib — Flutist, home">
+      <span class="brand-name">Aaron Rib</span>
+      <img class="brand-flower" src="images/brand-flower.svg" alt="" aria-hidden="true" width="18" height="18" />
+      <span class="brand-role">Flutist</span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="about.html">About</a>
+      <a href="media.html" aria-current="page">Media</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main" class="media-main">
+    <!-- ============================ LISTEN ============================ -->
+    <section class="media-section" aria-label="Audio recordings">
+      <div class="audio-grid">
+        <figure class="audio-item">
+          <figcaption>
+            <span class="work">I Will Not Be Sad In This World</span>
+            <span class="composer">Eve Beglarian · alto flute &amp; electronics (live)</span>
+          </figcaption>
+          <audio controls preload="none" src="audio/beglarian.mp3">
+            Your browser doesn’t support audio playback. <a href="audio/beglarian.mp3">Download the clip.</a>
+          </audio>
+        </figure>
+
+        <figure class="audio-item">
+          <figcaption>
+            <span class="work">Symphony No. 9, Movement I</span>
+            <span class="composer">Gustav Mahler · orchestral solo</span>
+          </figcaption>
+          <audio controls preload="none" src="audio/mahler9.mp3">
+            Your browser doesn’t support audio playback. <a href="audio/mahler9.mp3">Download the clip.</a>
+          </audio>
+        </figure>
+
+        <figure class="audio-item">
+          <figcaption>
+            <span class="work">Dance of the Blessed Spirits</span>
+            <span class="composer">C. W. Gluck</span>
+          </figcaption>
+          <audio controls preload="none" src="audio/gluck.mp3">
+            Your browser doesn’t support audio playback. <a href="audio/gluck.mp3">Download the clip.</a>
+          </audio>
+        </figure>
+
+        <figure class="audio-item">
+          <figcaption>
+            <span class="work">Duos for Flutes, Op. 34</span>
+            <span class="composer">Robert Muczynski · live</span>
+          </figcaption>
+          <audio controls preload="none" src="audio/muczynski.mp3">
+            Your browser doesn’t support audio playback. <a href="audio/muczynski.mp3">Download the clip.</a>
+          </audio>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============================ WATCH ============================ -->
+    <section class="media-section" aria-label="Video performances">
+      <div class="video-grid">
+        <figure class="video">
+          <div class="frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/gpJcIN4ImRY" title="Prélude à l’après-midi d’un faune, arr. for flute and piano — Aaron Rib"
+              loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+          <figcaption>
+            <span class="work">Prélude à l’après-midi d’un faune</span>
+            <span class="composer">Claude Debussy · arr. flute &amp; piano</span>
+          </figcaption>
+        </figure>
+
+        <figure class="video">
+          <div class="frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/wysUlnynTeg" title="Sonata for Flute, Viola, and Harp by Claude Debussy — Aaron Rib"
+              loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+          <figcaption>
+            <span class="work">Sonata for Flute, Viola &amp; Harp</span>
+            <span class="composer">Claude Debussy</span>
+          </figcaption>
+        </figure>
+
+        <figure class="video">
+          <div class="frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/70tD-SDGcqg" title="Weinberg, Twelve Miniatures for Flute and Piano, Op. 29 — Aaron Rib"
+              loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+          <figcaption>
+            <span class="work">Twelve Miniatures for Flute &amp; Piano, Op. 29</span>
+            <span class="composer">Mieczysław Weinberg</span>
+          </figcaption>
+        </figure>
+
+        <figure class="video">
+          <div class="frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/5m_huLzoAlg" title="Jerusalem of Gold for flute trio — Aaron Rib"
+              loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+          <figcaption>
+            <span class="work">Jerusalem of Gold <em>(Yerushalayim Shel Zahav)</em></span>
+            <span class="composer">Naomi Shemer · arr. flute trio</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+      <p class="footer-copy">© 2027 Aaron Rib. All rights reserved.</p>
+      <button type="button" class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.5 1.5M17.9 17.9l1.5 1.5M2.5 12h2M19.5 12h2M4.6 19.4l1.5-1.5M17.9 6.1l1.5-1.5"/></svg>
+      </button>
+  </footer>
+</body>
+</html>

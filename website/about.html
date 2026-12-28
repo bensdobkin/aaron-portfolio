@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16.png" />
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
+  <title>About — Aaron Rib</title>
+  <meta name="description" content="Aaron Rib (they/them) is an Atlanta-based flutist who seeks to share joy, love, and kinship through the transformative experience of live music-making." />
+  <link rel="preload" href="fonts/EBGaramond-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/home.css" />
+  <script>
+    // Set the theme before first paint (no flash): light by default; dark only if chosen.
+    (function () {
+      try {
+        // Always light unless the visitor has explicitly chosen dark.
+        var t = localStorage.getItem("theme") === "dark" ? "dark" : "light";
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+  <script src="js/theme.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Aaron Rib — Flutist, home">
+      <span class="brand-name">Aaron Rib</span>
+      <img class="brand-flower" src="images/brand-flower.svg" alt="" aria-hidden="true" width="18" height="18" />
+      <span class="brand-role">Flutist</span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="about.html" aria-current="page">About</a>
+      <a href="media.html">Media</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main" class="about-main">
+    <div class="about-col">
+      <p class="about-lead">Aaron Rib is an Atlanta-based flutist who seeks to share joy, love, and kinship through the transformative experience of live music-making.</p>
+
+      <div class="prose">
+        <p>An ardent believer in the power of imaginative storytelling, Aaron strives for a humanistic approach to performance through expressive playing and an emphasis on the listener’s experience. Aaron particularly enjoys chamber and orchestral settings, where they can collaborate with other artists to engage and connect with audiences through live performance. Aaron is also a dedicated proponent of music education and the positive impact it can have on the lives of students of any age and background.</p>
+      </div>
+
+      <div class="about-figure">
+        <img src="images/about-portrait.jpg"
+             alt="Aaron Rib standing in a stone doorway, holding a flute." width="1200" height="1600" />
+      </div>
+
+      <div class="prose">
+        <p>Aaron enjoys a burgeoning career as an orchestral flutist and currently serves as the <strong>Second Flute &amp; Piccolo of the Atlanta Ballet Orchestra</strong>. They have also been appointed Acting Assistant Principal Flute of the Huntsville Symphony Orchestra for the 2026–27 season. Orchestral engagements include performances with the Atlanta, Alabama, Chattanooga, Huntsville, Columbus, Georgia, LaGrange, Canton, Johnstown, and Wheeling symphonies, as well as The Atlanta Opera. As a freelance artist, their explorations of chamber music are varied and genre-bending, ranging from the world premiere of Persian composer Reza Vali’s <em>Kismet</em> for three flutes with Pittsburgh new music ensemble NAT 28, to sold-out performances of “A New World: Music from Final Fantasy” under the direction of conductor-composer Eric Roth. Beyond the stage, Aaron’s desire to grow a love for music in others drives their passion for expanding classical music accessibility, inclusivity, and education. Previous projects include co-founding Azure Family Concerts Pittsburgh, a sensory-friendly concert series for individuals with autism, and presenting a lecture-recital exploring diverse flute duo repertoire at the National Flute Association 2024 convention in San Antonio, TX. An active educator in the Atlanta community, Aaron serves as the Atlanta Flute Club’s Young Artist Competition Coordinator and teaches flute at The Lovett School and their private studio in Underwood Hills.</p>
+
+        <p>Born and raised in Clearwater, Florida, Aaron received their Bachelor of Music in Instrumental Performance at the Frost School of Music—University of Miami, and their Master of Music degree at Carnegie Mellon University in Pittsburgh, Pennsylvania. During their education, they achieved several milestones in their artistic growth, including First Prize at the National Flute Association 2020 Orchestral Audition &amp; Masterclass Competition, First Prize at the 2020 BIG ARTS Classical Music Scholarship Competition, and a featured solo performance on WQXR, New York City’s classical station, in July 2019. They have attended festivals as a fellow at Festival Napa Valley and spent two summers at Brevard Music Center. Aaron is indebted to the wisdom and artistry of their foundational instructors Lorna McGhee, Jennifer Grim, Trudy Kane, and Carmen Bannon, and grateful for additional studies with Alberto Almarza, Valerie Coleman, Amy Porter, and Dilshad Posnock. Aaron is dedicating their career to fostering human connection wherever they live and carrying on the legacy of musical joy from their mentors. Offstage, Aaron enjoys spending time outdoors and searching for new and exciting vegan recipes with their partner Ben.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+      <p class="footer-copy">© 2027 Aaron Rib. All rights reserved.</p>
+      <button type="button" class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.5 1.5M17.9 17.9l1.5 1.5M2.5 12h2M19.5 12h2M4.6 19.4l1.5-1.5M17.9 6.1l1.5-1.5"/></svg>
+      </button>
+  </footer>
+</body>
+</html>

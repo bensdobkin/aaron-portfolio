@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16.png" />
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
+  <title>Aaron Rib — Flutist</title>
+  <meta name="description" content="Aaron Rib (they/them) is an Atlanta-based flutist who seeks to share joy, love, and kinship through the transformative experience of live music-making." />
+  <link rel="preload" href="fonts/EBGaramond-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/home.css" />
+  <script>
+    // Set the theme before first paint (no flash): light by default; dark only if chosen.
+    (function () {
+      try {
+        // Always light unless the visitor has explicitly chosen dark.
+        var t = localStorage.getItem("theme") === "dark" ? "dark" : "light";
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+  <script src="js/theme.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="home-screen">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Aaron Rib — Flutist, home">
+        <span class="brand-name">Aaron Rib</span>
+        <img class="brand-flower" src="images/brand-flower.svg" alt="" aria-hidden="true" width="18" height="18" />
+        <span class="brand-role">Flutist</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="about.html">About</a>
+        <a href="media.html">Media</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main class="home-split" id="main">
+      <div class="split-photo">
+        <img src="images/home-portrait.jpg"
+             alt="Aaron Rib seated and laughing between two stone columns under a Gothic arch, holding a flute." />
+      </div>
+      <div class="split-text">
+        <h1 class="hero-statement">Aaron Rib is an artist who seeks to share joy, love, and kinship through the transformative experience of live music-making.</h1>
+        <div class="split-flowers" aria-hidden="true">
+          <svg viewBox="0 0 255 255" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+            <path class="flower-shape" d="M194.253 120.789C193.547 120.789 192.84 120.789 192.134 121.496C192.84 120.789 193.547 119.377 192.84 119.377C204.848 110.194 220.389 93.9473 200.61 84.7644C179.419 75.5816 179.419 101.011 180.832 115.845V116.551C180.125 115.845 180.125 115.138 179.419 115.138C179.419 115.138 178.713 115.138 178.713 115.845C177.3 101.011 171.649 82.6453 149.752 94.6536C128.56 106.662 152.577 120.083 167.411 127.147C167.411 127.853 168.824 128.559 170.236 128.559C169.53 128.559 169.53 128.559 168.824 128.559C153.283 122.909 125.029 116.551 132.092 139.861C140.569 166.703 161.053 151.163 171.649 139.861C172.355 139.861 173.062 139.861 173.768 139.155C173.768 139.155 173.768 139.155 173.768 139.861C166.704 147.631 156.815 160.346 160.347 169.529C153.283 184.363 139.862 209.792 125.029 225.332H124.322C121.497 228.158 117.965 230.983 115.139 233.102C124.322 181.537 113.727 137.742 105.957 115.845C110.901 116.551 116.552 115.138 123.616 110.9C150.458 96.0664 119.378 78.4071 100.306 69.9306C101.012 69.2243 100.306 67.8115 98.8928 67.1052C100.306 67.8115 101.718 67.8115 102.425 67.1052C114.433 76.288 139.862 91.1218 144.101 60.7478C148.339 35.3185 120.084 48.7395 105.25 56.5096H104.544C104.544 55.8032 103.131 55.0969 101.718 55.8032C102.425 55.0969 103.131 54.3905 103.837 54.3905C122.203 48.0331 147.632 33.9057 122.203 9.8891C101.012 -9.8893 93.2418 21.191 90.4163 41.6758C89.71 41.6758 89.0036 43.0885 89.0036 44.5013C89.0036 44.5013 89.0036 44.5013 88.2972 44.5013C88.2972 43.0885 87.5909 41.6758 86.8845 41.6758C89.71 22.6038 90.4163 -5.65107 64.987 3.53176C37.4385 13.421 58.6296 36.7312 73.4634 49.4459C73.4634 49.4459 73.4634 50.1523 74.1698 50.1523C72.0507 48.7395 70.6379 48.7395 70.6379 49.4459V50.1523C56.5105 37.4376 36.0258 25.4293 26.1366 55.0969C16.9537 84.0581 50.1532 76.288 70.6379 69.9306C71.3443 69.9306 72.7571 69.9306 74.8762 69.2243C74.1698 69.9306 74.1698 69.9306 73.4634 70.637C54.3914 79.1135 22.6047 97.4791 49.4468 112.313C80.5271 129.972 85.4717 98.1855 86.1781 79.1135C86.8845 79.1135 87.5909 78.4071 87.5909 76.9944V77.7007C87.5909 90.4154 89.71 110.9 101.012 116.551C107.369 134.21 116.552 168.823 113.727 211.205C110.901 202.022 105.957 188.601 98.8928 178.712C86.8845 162.465 52.9787 149.044 52.9787 149.044C52.9787 149.044 52.9787 149.751 52.9787 150.457H52.2723C52.2723 150.457 52.2723 150.457 52.9787 151.163C52.9787 156.108 55.0978 167.41 66.3997 187.188C79.1144 209.086 103.837 218.269 113.02 220.388C111.607 230.983 110.195 241.579 107.369 252.174L111.607 253.587C113.02 249.349 113.727 245.111 114.433 240.166C119.378 237.341 124.322 233.102 129.267 228.158C135.624 228.864 148.339 230.277 158.228 227.451C170.236 223.92 185.07 209.086 188.602 206.26H189.308V204.848C188.602 204.848 187.896 204.848 187.189 204.848C183.657 203.435 175.887 202.022 161.053 204.141C154.696 204.848 148.339 207.673 143.394 210.499C151.871 197.784 158.934 184.363 163.879 174.474C166.704 177.299 170.236 179.418 176.594 180.831C199.904 186.482 192.134 159.64 185.776 144.1C186.483 144.1 186.483 142.687 186.483 141.274C187.189 142.687 187.896 143.393 188.602 142.687C190.721 154.695 197.078 177.299 216.15 161.759C231.691 149.044 208.38 140.568 195.666 137.742H194.959C194.959 137.036 194.959 136.33 193.547 135.623C194.253 135.623 194.959 135.623 195.666 135.623C209.793 141.981 232.397 146.925 230.278 120.083C228.865 96.0664 207.674 110.194 194.253 120.789Z"/>
+          </svg>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+      <p class="footer-copy">© 2027 Aaron Rib. All rights reserved.</p>
+      <button type="button" class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.5 1.5M17.9 17.9l1.5 1.5M2.5 12h2M19.5 12h2M4.6 19.4l1.5-1.5M17.9 6.1l1.5-1.5"/></svg>
+      </button>
+  </footer>
+
+</body>
+</html>
