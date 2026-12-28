@@ -172,6 +172,79 @@ body {
   border-radius: 8px;
 }
 
+/* --------------------------------------------------------------------------
+   MOBILE NAV — hamburger button + full-screen overlay (injected by theme.js).
+   Hidden on desktop; the media query below swaps the inline nav for this.
+   -------------------------------------------------------------------------- */
+.nav-toggle {
+  display: none;                 /* shown at the mobile breakpoint */
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  background: transparent;
+  border: 1px solid var(--chip-border);
+  border-radius: 8px;
+  color: var(--ink);
+  cursor: pointer;
+  position: relative;
+  z-index: 1001;
+}
+.nav-toggle:hover { background: var(--chip-bg); }
+.nav-toggle:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+.nav-toggle span {
+  display: block;
+  width: 18px;
+  height: 1.5px;
+  background: currentColor;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+.nav-toggle.is-open span:nth-child(1) { transform: translateY(5.5px) rotate(45deg); }
+.nav-toggle.is-open span:nth-child(2) { opacity: 0; }
+.nav-toggle.is-open span:nth-child(3) { transform: translateY(-5.5px) rotate(-45deg); }
+
+.nav-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 88px var(--frame) 40px;
+  background: var(--bg);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+.nav-overlay.is-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+.nav-overlay a {
+  color: var(--muted);
+  font-size: 30px;
+  line-height: 1.2;
+  letter-spacing: -0.4px;
+  text-decoration: none;
+  padding: 18px 2px;
+  border-bottom: 1px solid var(--divider);
+  transition: color 0.15s ease;
+}
+.nav-overlay a:hover,
+.nav-overlay a:focus-visible,
+.nav-overlay a[aria-current="page"] { color: var(--ink); }
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-toggle span,
+  .nav-overlay { transition: none; }
+}
+
 /* ===========================================================================
    HOME
    ========================================================================== */
@@ -529,7 +602,7 @@ html[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
 @media (max-width: 820px) {
   .home-screen { height: auto; }
   .home-split { flex-direction: column; }
-  .split-photo { flex: none; width: 100%; aspect-ratio: 4 / 5; min-height: 0; }
+  .split-photo { flex: none; width: 100%; aspect-ratio: 1 / 1; min-height: 0; }
   .split-text { width: 100%; gap: 24px; }
   .split-flowers { align-self: flex-start; margin-top: 8px; }
 }
@@ -537,14 +610,12 @@ html[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
 @media (max-width: 640px) {
   :root { --frame: 16px; }
   .site-header { gap: 14px; }
-  .nav { gap: 18px; }
   .hero-statement { font-size: clamp(24px, 6vw, 30px); line-height: 1.22; }
   .video-grid { grid-template-columns: 1fr; }
   .audio-grid { grid-template-columns: 1fr; }
-}
+  .prose { font-size: 18px; }       /* slightly smaller body copy on phones */
 
-/* Stack the header on phones so the nav never clips. */
-@media (max-width: 460px) {
-  .site-header { flex-direction: column; align-items: flex-start; gap: 10px; }
-  .nav { justify-content: flex-start; }
+  /* Swap the inline nav for the hamburger + overlay. */
+  .nav { display: none; }
+  .nav-toggle { display: inline-flex; }
 }
